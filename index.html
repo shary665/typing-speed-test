@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Typing Speed Test</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <a href="#" class="small-logo">
+        <img src="./assets/images/logo-small.svg" alt="logo icon" width="30" height="30">
+      </a>
+      <a href="#" class="large-logo">
+        <img src="./assets/images/logo-large.svg" alt="logo icon" width="250">
+      </a>
+      <div class="best-score-div">
+        <img src="./assets/images/icon-personal-best.svg" alt="personal best" width="23" height="23">
+        <p>Best:<span class="best-score">92WPM</span></p>
+      </div>
+    </div>
+  </header>
+  <div class="Typing-test-window active">
+    <section class="sub-header">
+      <div class="container">
+        <div class="result-div">
+          <div class="wpm-div">
+            <p>WPM:</p><span class="wpm">0</span>
+          </div>
+          <div class="accuracy-div">
+            <p>Accuracy:</p><span class="accuracy">0%</span>
+          </div>
+          <div class="time-div">
+            <p>Time:</p><span class="time">0:0</span>
+          </div>
+        </div>
+        <div class="difficulty-div">
+          <!-- <select name="difficulty" class="difficulty">
+            <option value="Hard">Hard</option>
+            <option value="Medium">Medium</option>
+            <option value="Easy">Easy</option>
+          </select>
+          <select name="Timing" class="timing">
+            <option value="60">Timed(60s)</option>
+            <option value="90">Timed(90s)</option>
+            <option value="120">Timed(120s)</option>
+          </select> -->
+          <div class="dropdowns-sub">
+            <div class="dropdown">
+              <div class="select">
+                <span class="selected">Hard</span>
+                <div class="caret"></div>
+              </div>
+              <ul class="menu">
+                <li>Easy</li>
+                <li>Medium</li>
+                <li class="active">Hard</li>
+              </ul>
+            </div>
+
+            <div class="dropdown">
+              <div class="select">
+                <span class="selected">Timed(60s)</span>
+                <div class="caret"></div>
+              </div>
+              <ul class="menu">
+                <li class="active">Timed(60s)</li>
+                <li>Passage</li>
+              </ul>
+            </div>
+          </div>
+          <div class="difficulty-selection">
+            <div class="difficulty">
+              <span>Difficulty:</span>
+              <div class="difficulty-options">
+                <span class="selected">Easy</span>
+                <span>Medium</span>
+                <span>Hard</span>
+              </div>
+            </div>
+            <div class="Mode">
+              <span>Mode:</span>
+              <div class="difficulty-mode">
+                <span class="selected">Timed(60s)</span>
+                <span>Passage</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="text-section">
+      <div class="container">
+        <p class="text">The sun rose over the quiet town. Birds sang in the trees as people woke up and started their
+          day.
+          It was going to be a warm and sunny morning.</p>
+        <button class="restart-btn active"><span>Restart Test</span><img src="./assets/images/icon-restart.svg"
+            alt=""></button>
+      </div>
+      <div class="overlay active">
+        <button class="btn-primary start-typing-btn">Start Typing Test</button>
+        <p>or click the text and Start Typing</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="result-window ">
+    <div class="container">
+      <div class="first-type-test">
+        <div class="baseline">
+          <img src="./assets/images/icon-completed.svg" width="40" height="40" class="reuslt-img active">
+          <h2 class="result-heading">Baseline Established!</h2>
+          <p class="result-decs">you've set the bar. Now the real challenge begins--time to beat it.</p>
+        </div>
+        <div class="results-list">
+          <div class="result-card">
+            <h3>WPM:</h3>
+            <p class="result-wpm">
+              85
+            </p>
+          </div>
+          <div class="result-card">
+            <h3>Accuracy:</h3>
+            <p class="result-accuracy">
+              85%
+            </p>
+          </div>
+          <div class="result-card">
+            <h3>Characters</h3>
+            <p class="result-chars">
+              <span class="correct-char">120</span>/<span class="Incorrect-char">5</span>
+            </p>
+          </div>
+        </div>
+        <button class="result-restart-btn ">
+          <span class="result-btn-text">Beat This Score</span>
+          <img src="./assets/images/icon-restart.svg" width="20" height="20">
+        </button>
+
+      </div>
+    </div>
+  </section>
+  <div class="confetti ">
+
+  </div>
+
+  <!--  Personal best:  PB  WPM
+
+  WPM:  WPM 
+  Accuracy:  Accuracy 
+  Time:  Time 
+
+  Difficulty:
+  Easy
+  Medium
+  Hard
+
+  Mode:
+  Timed (60s)
+  Passage
+
+   Passage 
+
+  Start Typing Test
+  Or click the text and start typing
+
+  Test Complete Start 
+
+  Test Complete!
+  Solid run. Keep pushing to beat your high score.
+
+  WPM:  WPM
+  Accuracy:  Accuracy
+  Characters:  Correct/Incorrect 
+Go Again
+  -->
+
+  <!-- Test Complete End -->
+
+  <script src="./assets/Js/script.js"></script>
+</body>
+
+</html>
